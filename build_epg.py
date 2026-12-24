@@ -7,6 +7,9 @@ FEEDS={'BA':'https://www.free-epg.de/api/epg/ba.xml.gz','HR':'https://www.free-e
 def norm(s):
     return re.sub(r'[^a-z0-9]','',s.casefold())
 
+def idbase(s):
+    return norm(re.sub(r'\.(ba|hr|rs)$','',s,flags=re.I))
+
 def get(url):
     req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 personal-epg'})
     with urllib.request.urlopen(req,timeout=120) as resp: data=resp.read()
@@ -45,7 +48,8 @@ def main():
                     display=[e.text or '' for e in source.findall('display-name')]
                     if explicit and sid==explicit: candidates=[(reg,sid,source)];break
                     if not explicit and old and sid==old: candidates.append((reg,sid,source))
-                    elif not explicit and norm(name) in {norm(n) for n in display}:candidates.append((reg,sid,source))
+                    elif not explicit and (norm(name) in {norm(n) for n in display} or idbase(sid)==norm(name)):
+                        candidates.append((reg,sid,source))
                 if explicit and candidates:break
             unique={(r,s):e for r,s,e in candidates}
             # No guessing on ambiguous IDs or regional variants.
