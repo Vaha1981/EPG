@@ -1,0 +1,1962 @@
+[
+  {
+    "name": "Federalna",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "BHT",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sarajevo",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hayat",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova BH",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "N1",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "FACE",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "O Kanal",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "OBN",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Moja TV",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HRT 1",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HRT 2",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HRT 3",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HRT 4",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova World",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova Cinema",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova Family",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL 2",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL Adria",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL+",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL Play",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL Living",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTL Crime",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Doma",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "N1 HR",
+    "group": "Domaci",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Prva",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Prva Plus",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Prva Kick",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Prva Max",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Prva World",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "UNA",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "N1 Info",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova RS",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nova Series",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "B92",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Blic",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Euronews",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Newsmax Balkans",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Tanjug",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Kurir",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Novi Pazar",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTV 1",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTV 2",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTS 1",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTS 2",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTS 3",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Insta",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Insajder",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Informer",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "K1",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "KCN 1",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "KCN 2",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "KCN 3",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTRS",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTRS Plus",
+    "group": "Domaci",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "ATV",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Alfa",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "TK",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HIT",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Herceg",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "BN",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Tatabrada",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Kakanj",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hema",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hayat Stil I Zivot",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hayat Plus",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Mekka",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Mir",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Igman",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Televizija 5",
+    "group": "Domaci",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "BIR",
+    "group": "Domaci",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HBO",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HBO 2",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HBO 3",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HBO Max",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinemax",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinemax 2",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar Premiere 1",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar Premiere 2",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "SuperStar",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "SuperStar 2",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "SuperStar 3",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pickbox",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "FilmBox Emotion",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar 2",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar Fantasy",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar Action",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinestar Comedy",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Star Movies",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Star",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "AMC",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Viasat Kino",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Diva",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Kino",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "SciFi",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "M1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cinemania",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Star Life",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Star Crime",
+    "group": "Film",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "AXN Spin",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "AXN Adria",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Premium",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Movies",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Action",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Crime & Mystery",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Thriller",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Sci-FI & Fantasy",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Horror",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Comedy",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Family",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Western",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Film",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Classic",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Serije",
+    "group": "Film",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Box Office 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Box Office 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Box Office 3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Euro Cinema 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Euro Cinema 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Euro Cinema 3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Euro Cinema 4",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+4",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+5",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+6",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+7",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+8",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+9",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Cine+10",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 4",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 5",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 6",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 7",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Select 8",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 4",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 5",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 6",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 7",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 8",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 9",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora 10",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora Premiere 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Gora Premiere 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 4",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 5",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 6",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 7",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 8",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 9",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 10",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro 11",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Maxcro Action",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HBO GO",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Total Cinema 1",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Total Cinema 2",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Total Cinema 3",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Box Office 4",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Box Office 5",
+    "group": "Film",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nat Geo Wild",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Viasat Nature",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Animal Planet",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "BBC Earth",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "DocuBox",
+    "group": "Dokumentarni",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "National Geographic",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Discovery Channel",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "History",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "History 2",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Viasat History",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Viasat Explore",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Doku",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Discovery ID",
+    "group": "Dokumentarni",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Discovery Science",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Discovery ID Xtra",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "E!",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Crime & Investigation",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Pedia",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Da Vinci Learning",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "DOX",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "TLC",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "CBS",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Nautical",
+    "group": "Dokumentarni",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Travel Channel",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Lov I Ribolov",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Kuvar",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Food Network",
+    "group": "Dokumentarni",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "24 Kitchen",
+    "group": "Dokumentarni",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Premium 1 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Premium 2 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Premium 3 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Premium 4 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Premium 5 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena 1 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport1.rs"
+  },
+  {
+    "name": "Arena 2 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport2.rs"
+  },
+  {
+    "name": "Arena 3 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport3.rs"
+  },
+  {
+    "name": "Arena 4 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport4.rs"
+  },
+  {
+    "name": "Arena 5 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport5.rs"
+  },
+  {
+    "name": "Arena 6 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport6.rs"
+  },
+  {
+    "name": "Arena 7 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport7.rs"
+  },
+  {
+    "name": "Arena 8 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport8.rs"
+  },
+  {
+    "name": "Arena 9 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport9.rs"
+  },
+  {
+    "name": "Arena 10 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport10.rs"
+  },
+  {
+    "name": "Arena 1x2 RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport1x2.rs"
+  },
+  {
+    "name": "Arena Adrenalin RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Fight RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaFight.rs"
+  },
+  {
+    "name": "Fight Network RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena Tenis RS",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena 1 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport1.hr"
+  },
+  {
+    "name": "Arena 2 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport2.hr"
+  },
+  {
+    "name": "Arena 3 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport3.hr"
+  },
+  {
+    "name": "Arena 4 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport4.hr"
+  },
+  {
+    "name": "Arena 5 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport5.hr"
+  },
+  {
+    "name": "Arena 6 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport6.hr"
+  },
+  {
+    "name": "Arena 7 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport7.hr"
+  },
+  {
+    "name": "Arena 8 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport8.hr"
+  },
+  {
+    "name": "Arena 9 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport9.hr"
+  },
+  {
+    "name": "Arena 10 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport10.hr"
+  },
+  {
+    "name": "Arena Premium 1 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSportPremium1BH.ba"
+  },
+  {
+    "name": "Arena Premium 2 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSportPremium2BH.ba"
+  },
+  {
+    "name": "Arena Premium 3 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSportPremium3BH.ba"
+  },
+  {
+    "name": "Arena 1 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport1.ba"
+  },
+  {
+    "name": "Arena 2 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport2.ba"
+  },
+  {
+    "name": "Arena 3 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport3.ba"
+  },
+  {
+    "name": "Arena 4 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport4.ba"
+  },
+  {
+    "name": "Arena 5 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport5BH.ba"
+  },
+  {
+    "name": "Arena 6 BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": "ArenaSport6BH.ba"
+  },
+  {
+    "name": "Arena Fight BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Arena PL BH",
+    "group": "Sport",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Max Sport 1 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Max Sport 2 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 1 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 2 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 3 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 4 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 5 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 6 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 7 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 8 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 9 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub 10 HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sport Klub Fight HR",
+    "group": "Sport",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sportska TV",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hajduk TV",
+    "group": "Sport",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Eurosport 1",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Eurosport 2",
+    "group": "Sport",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hayat Music",
+    "group": "Muzika",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hayat Love Box",
+    "group": "Muzika",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Hayat Folk",
+    "group": "Muzika",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Sevdah",
+    "group": "Muzika",
+    "region": "BA",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "O Music",
+    "group": "Muzika",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "CMC",
+    "group": "Muzika",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "DMC",
+    "group": "Muzika",
+    "region": "HR",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "MTV Adria",
+    "group": "Muzika",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Music",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Music 2",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Hits",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RS: Pink Hits 2",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink & Roll",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "TDI Radio",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "HIT FM",
+    "group": "Muzika",
+    "region": "",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "CityPlay",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "BN Music",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Grand",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Grand 2",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Folk 1",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "Pink Folk 2",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  },
+  {
+    "name": "RTS Muzika",
+    "group": "Muzika",
+    "region": "RS",
+    "old_tvg_id": "",
+    "freeepg_id": ""
+  }
+]
