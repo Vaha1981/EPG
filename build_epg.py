@@ -2,7 +2,7 @@ import gzip, json, re, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from collections import defaultdict
 BASE=Path(__file__).parent
-FEEDS={'BA':'https://iptv-epg.org/files/epg-ba.xml.gz','HR':'https://iptv-epg.org/files/epg-hr.xml.gz','RS':'https://iptv-epg.org/files/epg-rs.xml.gz'}
+FEEDS={'BA':'https://iptv-epg.org/files/epg-jtklokzhfs.xml.gz'}
 
 def norm(s):
     return re.sub(r'[^a-z0-9]','',s.casefold())
